@@ -35,6 +35,7 @@ class LineItem(BaseModel):
     category: Category
     is_alcohol: bool
     is_personal: bool
+    is_public_transport: bool = Field(description="Bus, train or city pass; not taxi")
     nights: int | None = Field(description="Nights, only for room charges")
 
 
@@ -49,3 +50,11 @@ class Extraction(BaseModel):
     claim_purpose: Literal["clear", "unclear", "doubtful"]
     claim_concern: str | None = Field(
         description="Why the purpose is unclear or doubtful, otherwise null")
+
+@dataclass(frozen=True)
+class Result:
+    id: int
+    category: str
+    amount_eur: Decimal
+    decision: str
+    reasoning: str
