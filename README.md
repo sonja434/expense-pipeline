@@ -24,7 +24,7 @@ A free key is available at https://aistudio.google.com/api-keys.
 
 ```powershell
 python main.py          # writes results.csv, takes about 3 minutes
-python -m pytest -q     # rule tests, no API calls
+python -m pytest -q     # tests, no API calls
 ```
 
 ## AI model
@@ -88,7 +88,6 @@ Rules are applied in this order:
 - Duplicate detection covers one run only and misses re-scanned copies.
   Comparing vendor and receipt number against stored history would help.
 - Cache AI responses so rule changes do not need new API calls.
-- Add tests for retries and invalid AI responses using a mocked API.
 
 ## Regression testing (not implemented)
 
