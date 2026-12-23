@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,Alcohol is not reimbursed.
+2,software,480.00,MANUAL_REVIEW,480.00 EUR is over the 200 EUR threshold; check that the purchase was authorised.
+3,accommodation,110.00,APPROVED,Accommodation expense of 110.00 EUR matches the claim and is within policy.
+4,meal,60.00,APPROVED,Meal expense of 60.00 EUR matches the claim and is within policy.
+5,services,150.00,APPROVED,Services expense of 150.00 EUR matches the claim and is within policy.
+6,meal,25.00,APPROVED,Meal expense of 25.00 EUR matches the claim and is within policy.
+7,software,80.00,APPROVED,Software expense of 80.00 EUR matches the claim and is within policy.
+8,meal,18.00,MANUAL_REVIEW,Same document as claim(s) 23; check which is valid.
+9,meal,95.00,REJECTED,Meal of 95.00 EUR exceeds the 80 EUR limit.
+10,equipment,90.00,REJECTED,Personal expenses are not reimbursed.
+11,services,60.00,MANUAL_REVIEW,Check the business purpose: The claim description 'misc' and line item 'Services as agreed' are too vague to know what specific service was bought or why.
+12,equipment,200.00,APPROVED,Equipment expense of 200.00 EUR matches the claim and is within policy.
+13,transport,10.00,MANUAL_REVIEW,Claimed 30.00 EUR but document shows 10.00 EUR; check the correct amount.
+14,software,49.00,APPROVED,Software expense of 49.00 EUR matches the claim and is within policy.
+15,equipment,-20.00,MANUAL_REVIEW,Credit note; check which earlier expense it offsets.
+16,accommodation,115.00,APPROVED,Accommodation expense of 115.00 EUR matches the claim and is within policy.
+17,accommodation,140.00,APPROVED,Accommodation expense of 140.00 EUR matches the claim and is within policy.
+18,equipment,450.00,MANUAL_REVIEW,450.00 EUR is over the 200 EUR threshold; check that the purchase was authorised.
+19,meal,24.80,APPROVED,Meal expense of 24.80 EUR matches the claim and is within policy.
+20,transport,14.00,APPROVED,Transport expense of 14.00 EUR matches the claim and is within policy.
+21,services,40.00,MANUAL_REVIEW,Same document as claim(s) 25; check which is valid.
+22,accommodation,300.00,REJECTED,Accommodation exceeds 120 EUR per night.
+23,meal,18.00,MANUAL_REVIEW,Same document as claim(s) 8; check which is valid.
+24,transport,9.00,APPROVED,Transport expense of 9.00 EUR matches the claim and is within policy.
+25,services,40.00,MANUAL_REVIEW,Same document as claim(s) 21; check which is valid.
+26,services,150.00,APPROVED,Services expense of 150.00 EUR matches the claim and is within policy.
+27,services,100.00,APPROVED,Services expense of 100.00 EUR matches the claim and is within policy.
+28,meal,40.00,REJECTED,Meal of 40.00 EUR exceeds the 30 EUR limit.
+29,other,45.00,MANUAL_REVIEW,"Check the business purpose: The items are described generically as Item 1 and Item 2, making it impossible to determine what was purchased."
+30,equipment,530.00,MANUAL_REVIEW,530.00 EUR is over the 200 EUR threshold; check that the purchase was authorised.
+31,services,35.00,APPROVED,Services expense of 35.00 EUR matches the claim and is within policy.
+32,transport,12.00,APPROVED,Transport expense of 12.00 EUR matches the claim and is within policy.
+33,transport,12.00,MANUAL_REVIEW,Check the business purpose: Late-night weekend taxi (03:10 on Saturday) suggests private use despite business meeting claim.
+34,equipment,150.00,APPROVED,Equipment expense of 150.00 EUR matches the claim and is within policy.
+35,software,-12.00,MANUAL_REVIEW,Credit note; check which earlier expense it offsets.
+36,services,120.00,APPROVED,Services expense of 120.00 EUR matches the claim and is within policy.
+37,transport,59.90,APPROVED,Transport expense of 59.90 EUR matches the claim and is within policy.
+38,software,12.00,APPROVED,Software expense of 12.00 EUR matches the claim and is within policy.
+39,transport,30.00,APPROVED,Transport expense of 30.00 EUR matches the claim and is within policy.
+40,meal,6.00,APPROVED,Meal expense of 6.00 EUR matches the claim and is within policy.

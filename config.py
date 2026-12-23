@@ -6,6 +6,7 @@ from dotenv import load_dotenv
 BASE_DIR = Path(__file__).resolve().parent
 CLAIMS_PATH = BASE_DIR / "claims.csv"
 DOCUMENTS_DIR = BASE_DIR / "documents"
+RESULTS_PATH = BASE_DIR / "results.csv"
 
 load_dotenv(BASE_DIR / ".env")
 API_KEY = os.getenv("GEMINI_API_KEY")

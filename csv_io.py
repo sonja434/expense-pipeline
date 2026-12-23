@@ -3,7 +3,7 @@ from datetime import date
 from decimal import Decimal
 from pathlib import Path
 
-from models import Claim
+from models import Claim, Result
 
 
 def load_claims(path: Path) -> list[Claim]:
@@ -19,3 +19,11 @@ def load_claims(path: Path) -> list[Claim]:
             )
             for row in csv.DictReader(file)
         ]
+
+def write_results(path: Path, results: list[Result]) -> None:
+    with path.open("w", encoding="utf-8", newline="") as file:
+        writer = csv.writer(file)
+        writer.writerow(["id", "category", "amount_eur", "decision", "reasoning"])
+        for r in results:
+            writer.writerow([r.id, r.category, f"{r.amount_eur:.2f}",
+                             r.decision, r.reasoning])
